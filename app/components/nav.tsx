@@ -5,7 +5,7 @@ import {
   HomeOutlineRoundedIcon,
   FolderOpenOutlineIcon,
   MusicNote2RoundedIcon
-} from '../../components/icons'
+} from './icons'
 import { AnimatedSvg } from './animated-svg'
 
 // Must stay in the same order as the sections rendered by app/page.tsx, since
